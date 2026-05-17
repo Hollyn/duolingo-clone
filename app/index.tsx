@@ -3,13 +3,13 @@ import { Text, View } from "react-native";
 export default function Index() {
   return (
     <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
+      className="flex-1 justify-center items-center"
     >
-      <Text>Duolingo Clone</Text>
+      <Text
+        className="text-2xl text-indigo-600 font-bold"
+      >
+        Duolingo Clone
+      </Text>
     </View>
   );
 }
