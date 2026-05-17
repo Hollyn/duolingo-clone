@@ -3,3 +3,138 @@
 @import "tailwindcss/utilities.css";
 
 @import "nativewind/theme";
+
+:root {
+  color-scheme: light;
+}
+
+@theme {
+  --font-sans: "Poppins-Regular";
+  --font-poppins: "Poppins-Regular";
+  --font-poppins-medium: "Poppins-Medium";
+  --font-poppins-semibold: "Poppins-SemiBold";
+  --font-poppins-bold: "Poppins-Bold";
+
+  --color-brand-purple: #6c4ef5;
+  --color-brand-deep-purple: #5b3bf6;
+  --color-brand-blue: #4d8bff;
+  --color-brand-green: #21c16b;
+  --color-success: #21c16b;
+  --color-warning: #ffc800;
+  --color-streak: #ff8a00;
+  --color-error: #ff4d4f;
+  --color-info: #4d8bff;
+  --color-text-primary: #0d132b;
+  --color-text-secondary: #6b7280;
+  --color-border: #e5e7eb;
+  --color-surface: #f6f7fb;
+  --color-background: #ffffff;
+  --color-page: #fbfbfe;
+}
+
+@layer base {
+  * {
+    font-family: var(--font-poppins);
+  }
+}
+
+@utility ds-card {
+  border-width: 1px;
+  border-color: var(--color-border);
+  border-radius: 28px;
+  background-color: var(--color-background);
+}
+
+@utility ds-divider {
+  height: 1px;
+  flex-grow: 1;
+  background-color: var(--color-border);
+}
+
+@utility ds-section-title {
+  font-family: var(--font-poppins-semibold);
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--color-brand-purple);
+}
+
+@utility ds-subsection-label {
+  font-family: var(--font-poppins-semibold);
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+@utility ds-token-name {
+  font-family: var(--font-poppins-medium);
+  font-size: 13px;
+  line-height: 17px;
+  color: var(--color-text-secondary);
+}
+
+@utility ds-token-value {
+  font-family: var(--font-poppins-medium);
+  font-size: 11px;
+  line-height: 15px;
+  color: var(--color-text-secondary);
+}
+
+@utility ds-body-lg {
+  font-family: var(--font-poppins);
+  font-size: 16px;
+  line-height: 25.6px;
+  color: var(--color-text-primary);
+}
+
+@utility ds-body-md {
+  font-family: var(--font-poppins);
+  font-size: 14px;
+  line-height: 22.4px;
+  color: var(--color-text-primary);
+}
+
+@utility ds-body-sm {
+  font-family: var(--font-poppins);
+  font-size: 13px;
+  line-height: 20.8px;
+  color: var(--color-text-primary);
+}
+
+@utility ds-caption {
+  font-family: var(--font-poppins);
+  font-size: 11px;
+  line-height: 15.4px;
+  color: var(--color-text-primary);
+}
+
+@utility ds-h1 {
+  font-family: var(--font-poppins-bold);
+  font-size: 32px;
+  line-height: 38.4px;
+  color: var(--color-text-primary);
+}
+
+@utility ds-h2 {
+  font-family: var(--font-poppins-semibold);
+  font-size: 24px;
+  line-height: 31.2px;
+  color: var(--color-text-primary);
+}
+
+@utility ds-h3 {
+  font-family: var(--font-poppins-semibold);
+  font-size: 20px;
+  line-height: 26px;
+  color: var(--color-text-primary);
+}
+
+@utility ds-h4 {
+  font-family: var(--font-poppins-medium);
+  font-size: 16px;
+  line-height: 22.4px;
+  color: var(--color-text-primary);
+}
